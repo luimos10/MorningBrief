@@ -1,0 +1,74 @@
+🏛️ INSTITUTIONAL MORNING BRIEF | 2026-12-22
+────────────────────────────────────────
+🌐 1. MACRO & SENTIMIENTO (Flash View)
+• ▪️ DXY / VIX: DXY 106.1 (-0.06%), plano; sin impulso de dólar que condicione. VIX 17.89: volatilidad contenida en índices, desconectada del estrés en crypto y metales.
+• ▪️ Sentimiento: Fear & Greed 12 (Extreme Fear). Capitulación de sentimiento en crypto mientras el equity sube: divergencia de régimen. Históricamente zona de contrarian bounce, pero sin confirmación estructural el miedo extremo no es señal de compra.
+• ▪️ Catalizadores Hoy: Sin eventos macro de primer nivel en los datos recopilados. Flujo de titulares dominado por IA (OpenAI/Anthropic negociando acuerdos multimillonarios sobre modelos no lanzados: sentimiento pro-tech), Capital One/Cars.com (M&A) y SpaceX (scrub de Starship). Impacto direccional limitado. WTI +3.21% es el movimiento anómalo del día: vigilar contagio inflacionario.
+
+────────────────────────────────────────
+⚡ 2. ARQUITECTURA CRYPTO & FLUJO (SMC)
+
+> 📋 AUDITORÍA DE AYER (2026-12-21):
+> - $BTC (ayer $45,043 → hoy $45,157): Short en oferta $45,186–$45,815 NO activado (zona apenas rozada; máx. visible hoy bajo la zona). Sin trigger, setup vigente. SL $46,500 intacto. Cambio clave: el CVD pasó de alineado alcista a confirmación bajista; el rebote fue cobertura, no demanda.
+> - $ETH (ayer $1,483 → hoy $1,465): Short desde OB $1,497–$1,518 NO activado (precio no alcanzó la zona); el precio cayó -1.2% desde el nivel de ayer, favorable al sesgo. Setup vigente; el rebote falló antes de la oferta, lo que confirma debilidad. Divergencia bajista de CVD resuelta a la baja.
+> - $SOL (ayer $57.57 → hoy $57.22): Short $58.17–$58.96 NO activado; precio sin llegar a oferta. Setup vigente. Conflicto HTF/LTF persiste, aunque el CVD ya alinea bajista.
+> - Veredicto: 0/3 activados, 0 invalidados. Los tres siguen vigentes con mejor alineación de flujo. Paciencia: la ejecución exige retest de oferta.
+
+[TICKER: BTC/USDT] | $45,157 | RSI 44.8
+• Estructura (HTF/LTF): 4H mixta/transicional, bajo EMA 21/50/200 ($45,660 / $46,048 / $51,250), RSI 44.8. Sell-side sweep en $47,460 no sostuvo. LTF 1h en HH+HL alcista con Bull FVG activo $44,991–$45,295: rebote correctivo dentro de rango, contra la tendencia HTF.
+• Order Flow: Funding +0.0011% (longs pagan, enfriándose desde +0.0063%) | CVD: confirmación bajista | OI 31,787 (-1.09%) | L/S 77.2%/22.8%. Lectura: OI cae, longs saturados y CVD sin respaldo; perfil de flush latente.
+• 💧 Mapa de Liquidez: Oferta: resistencias $46,185 / $46,493, swing high $47,442, EQH $47,460 / $48,756. Demanda: soportes $44,468, swing low $43,818, $43,675. Bull FVG 1h $44,991–$45,295 es el imán inmediato: su pérdida abre $44,468.
+• 🎯 Plan de Acción: 🔴 Short en retest de oferta: Zona de Entrada $45,700–$46,185 | 🛡️ SL: $46,500 | 🎯 TP: $44,468 / $43,818. 🟡 Sin trade en medio del rango. Invalidación: cierre 4H sobre $46,500.
+
+[TICKER: ETH/USDT] | $1,465 | RSI 44.0
+• Estructura (HTF/LTF): 4H LH+LL bajista, precio bajo EMA 21/50/200 ($1,496 / $1,485 / $1,551), RSI 44.0. LTF 1h LH+LL bajista: alineación HTF/LTF completa, la mejor estructura del trío para short.
+• Order Flow: Funding +0.0029% | CVD: confirmación bajista | OI 696,842 (-2.25%, caída fuerte) | L/S 81.1%/18.9%. Lectura: longs siendo liquidados mientras el posicionamiento sigue extremo; potencial de cascada si cede soporte.
+• 💧 Mapa de Liquidez: Oferta: Bear FVG 1h $1,468–$1,490, Bear FVG $1,494–$1,503, Bear OB 4H $1,477–$1,515. Demanda: Bull FVG 1h $1,456–$1,463, soportes $1,452 / $1,415 / $1,412. Swing low $1,305 como objetivo de extensión.
+• 🎯 Plan de Acción: 🔴 Short desde OB/FVG: Zona de Entrada $1,477–$1,503 | 🛡️ SL: $1,530 | 🎯 TP: $1,452 / $1,415. Invalidación: cierre 4H sobre $1,515.
+
+[TICKER: SOL/USDT] | $57.22 | RSI 43.5
+• Estructura (HTF/LTF): 4H HH+HL formalmente alcista, pero RSI 43.5 y precio bajo EMA 21/50/200 ($58.15 / $58.12 / $62.90): estructura sin respaldo de momentum. LTF 1h mixto/transicional con CHoCH potencial (compresión).
+• Order Flow: Funding +0.0085% (el más alto del trío, en alza) | CVD: confirmación bajista | OI 2,842,054 (-1.39%) | L/S 81.1%/18.9%. Lectura: máxima carga de longs con CVD alineado a la baja: activo más frágil del trío ante un flush.
+• 💧 Mapa de Liquidez: Oferta: EMA 21/50 $58.12–$58.36, Bear FVG $57.94–$58.91, $59.52–$59.75. Demanda: soportes $56.84 / $56.29, Bull FVG $55.71–$55.96, EQL $54.64 (imán de liquidez).
+• 🎯 Plan de Acción: 🔴 Short en oferta: Zona de Entrada $57.94–$58.91 | 🛡️ SL: $60.20 | 🎯 TP: $56.29 / $54.64. 🟡 Sin long mientras LTF no confirme CHoCH. Invalidación: cierre 4H sobre $59.75.
+
+────────────────────────────────────────
+📊 3. CROSS-ASSET RADAR
+
+📈 ÍNDICES
+| Activo | Sesgo | Nivel Clave | Lectura |
+| :--- | :---: | :--- | :--- |
+| $SPX | 🟡 | $7,365 (EMA) | $7,349 bajo EMA 50; estructura LH+LL, rebote sin romper. Techo $7,427; sostener FVG $7,198–$7,317. |
+| $NDX | 🟢 | $24,792 (EMA) | Sobre EMAs, RSI 56.7; FVG $24,425–$24,882 como soporte. Resistencia $25,650. |
+| $DJI | 🔴 | $49,816 (EMA) | Rezagado: bajo EMAs, RSI 48.1, FVG bajista $49,502–$50,151 como techo. Pérdida de $48,985 abre $48,000. |
+
+💻 TOP TECH
+| Activo | Sesgo | Nivel Clave | Lectura |
+| :--- | :---: | :--- | :--- |
+| $AMZN | 🟢 | $267 (FVG alto) | Líder: RSI 60.7, +1.98% sobre EMAs. Retroceso a FVG $260–$267 = entrada; resistencia $274. |
+| $GOOGL | 🟡 | $294.5 (EMA 50) | +2.72% vs EMA; testea $295 con estructura LH+LL. Rechazo ahí = fade; ruptura abre $301. |
+| $NVDA | 🔴 | $146 (FVG bajista) | Bajo EMA 200 $163.9, LH+LL. Rebote débil (+0.16%) frente al resto del tech. |
+
+🥇 COMMODITIES
+| Activo | Sesgo | Nivel Clave | Lectura |
+| :--- | :---: | :--- | :--- |
+| $GOLD | 🔴 | $3,425 | -1.08%, RSI 38.8, LH+LL bajo EMAs. Rebotes a FVG $3,927–$3,990 son oferta; objetivo soporte $3,425. |
+| $SILVER | 🔴 | $40.05 | -1.98%, peor que oro. Mitigación FVG $40.05–$42.50; techo $42.72–$43.32. Pérdida de $40.05 acelera. |
+| $WTI | 🟡 | $84.61 | +3.21% testeando resistencia y FVG bajista $84.58–$86.03; estructura LH+LL. Rechazo = short táctico; cierre sobre $86 invalida. |
+
+📦 ETFS
+| Activo | Sesgo | Nivel Clave | Lectura |
+| :--- | :---: | :--- | :--- |
+| $SPY | 🟡 | $732 (EMA) | $731.48 pegado a EMA y FVG bajista $733.81–$734.36; sin ruptura no hay convicción. Soporte $730.33. |
+| $QQQ | 🟢 | $671 (EMA) | Sobre EMAs, RSI 56.5; FVG $666.5–$673 como soporte. Objetivo $694. |
+| $GLD | 🔴 | $328.7 | Testea Bull FVG $328.7–$331.0; pérdida abre $314. Oferta $333–$335. |
+
+────────────────────────────────────────
+🎯 4. TOP 3 WATCHLIST INSTITUCIONAL
+| Ticker | Dirección | Setup (SMC/Técnico) | Zona de Entrada | Invalidación (SL) | Objetivo (TP) |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| $ETH | 🔴 | Retest Bear OB 4H + Bear FVG con HTF/LTF alineados bajistas | $1,477–$1,503 | $1,530 | $1,452 / $1,415 |
+| $BTC | 🔴 | Retest Bear FVG 4H/1h en rebote correctivo; CVD bajista | $45,700–$46,185 | $46,500 | $44,468 / $43,818 |
+| $AMZN | 🟢 | Mitigación de FVG alcista 1h/4H en continuación | $260–$267 | $256 | $274 / $275 |
+
+> ⚠️ Radar de Riesgo: Cierre 4H de $BTC sobre $46,500 invalida toda la tesis bajista crypto y abre $47,460 | Posicionamiento: L/S 77–81% long en los tres activos con OI cayendo; ETH mayor riesgo de cascada (OI -2.25%, funding +0.0029%), SOL con funding más alto (+0.0085%) | Noticias: sin catalizador macro duro; flujo pro-IA sostiene tech, WTI +3.21% a vigilar | Volatilidad: VIX 17.89 bajo, divergencia equity alcista vs crypto/metales bajistas; si crypto rebota por miedo extremo (F&G 12) sin CVD, tratar como trampa de liquidez hasta ver CHoCH 4H.
