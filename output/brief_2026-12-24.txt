@@ -1,0 +1,74 @@
+🏛️ INSTITUTIONAL MORNING BRIEF | 2026-12-24
+────────────────────────────────────────
+🌐 1. MACRO & SENTIMIENTO (Flash View)
+• ▪️ DXY / VIX: DXY 106.18 (-0.18%): debilidad marginal, viento de cola para riesgo y metales. VIX 15.48: volatilidad implícita comprimida, no descuenta estrés. Divergencia clara frente al sentimiento cripto.
+• ▪️ Sentimiento: Fear & Greed 13 (Extreme Fear). Precio en máximos locales con miedo extremo: rally escéptico. Históricamente combustible para continuación, pero con flujo adverso (ver CVD).
+• ▪️ Catalizadores Hoy: PIB EE.UU. 3T a 4.3% (dato fuerte, ya digerido). Titular Trump/China sobre restricciones a chips: riesgo de cola para $NVDA y semis. Sesión de 24-dic con liquidez reducida: riesgo de barridos erráticos y spreads amplios.
+
+────────────────────────────────────────
+⚡ 2. ARQUITECTURA CRYPTO & FLUJO (SMC)
+
+> AUDITORÍA DEL BRIEF ANTERIOR (2026-12-23)
+> - $BTC (ref. $46,850, hoy $48,691, +3.9%): 🔴 SETUP SHORT INVALIDADO. La zona de entrada ($47,442–$47,930) fue atravesada y el precio superó el nivel de invalidación ($48,168) y el SL ($48,300). La oferta fue absorbida y los sweeps de $47,460 y $48,756 ya se ejecutaron. Long condicional ($45,666–$46,198): no se activó, el precio no retestó el FVG. Lectura: la tesis de distribución falló en precio; el CVD bajista persiste, así que la divergencia sigue sin resolverse.
+> - $ETH (ref. $1,506, hoy $1,573, +4.4%): 🔴 SETUP SHORT INVALIDADO. El precio superó $1,545 (invalidación) y el SL $1,560. El short en $1,515–$1,544 estaba stopeado. El long condicional (cierre 4H sobre $1,515, TP $1,541) se activó y cumplió su TP.
+> - $SOL (ref. $58.49, hoy $60.54, +3.5%): 🔴 SETUP SHORT NO ACTIVADO / PENDIENTE. El precio alcanzó la parte baja del Bear FVG ($59.46–$60.34) y se mantiene en $60.54, sin superar el SL de $61.00. Short vigente pero bajo estrés. Long táctico no se activó.
+> - Balance: el sesgo bajista de ayer fue incorrecto en los tres activos. Se corrige a sesgo alcista de estructura con cautela de flujo.
+
+[TICKER: BTC/USDT] | $48,691 | RSI 65.4
+• Estructura (HTF/LTF): 4H en HH+HL (Uptrend), precio $48,691 sobre EMA 21/50 ($46,931 / $46,574) y bajo EMA 200 ($50,086). Swing high $49,588, swing low $44,468. LTF 1h: CHoCH bullish tras downtrend (LH+LL). Estructura alcista con precio comprimiendo bajo $48,745 (resistencia inmediata).
+• Order Flow: Funding +0.0031% (longs pagan, enfriado vs +0.0086% de ayer) | CVD ⚠ divergencia bajista (precio sube, CVD baja) | OI 34,125 (-0.95%) | L/S 72.8%/27.2%. Lectura: OI cae con precio al alza, hay cierre de shorts y toma de beneficios; sin entrada de demanda spot. Funding bajando mejora la limpieza del rally.
+• 💧 Mapa de Liquidez: Oferta: $48,745, swing high $49,588 (liquidez buy-side), $51,100, EMA 200 $50,086. Demanda: Bull FVG 4H $47,987–$48,220, $47,282–$47,802 (confluencia LTF 1h $47,297–$47,547), $45,666–$46,698; Bull OB $44,953–$45,666. EQH $48,756 / $47,460 ya barridos.
+• 🎯 Plan de Acción: 🟢 Long en pullback: Zona de Entrada $47,282–$47,802 (Bull FVG 4H + LTF) | 🛡️ SL: $46,650 | 🎯 TP: $49,588 / $51,100. 🟡 Sin trade en $48,691 (extendido, pegado a oferta). 🔴 Short solo con sweep de $49,588 y rechazo LTF (CHoCH bajista) | 🛡️ SL: $50,200 | 🎯 TP: $47,987. Invalidación alcista: cierre 4H bajo $46,191.
+
+[TICKER: ETH/USDT] | $1,573 | RSI 62.2
+• Estructura (HTF/LTF): 4H mixta/transicional con CHoCH potencial en compresión. Precio $1,573 sobre EMA 21/50/200 ($1,523 / $1,503 / $1,529), recuperó la EMA 200: cambio de régimen respecto a ayer. Swing high $1,584.57, a 0.7% del precio.
+• Order Flow: Funding +0.0072% (longs pagan, ha subido) | CVD ⚠ divergencia bajista | OI 716,570 (-0.48%) | L/S 64.5%/35.5%. Lectura: rally con OI plano/cayendo y CVD negativo, mismo patrón de ayer pero ahora con precio sobre la EMA 200. L/S más equilibrado que $BTC y $SOL.
+• 💧 Mapa de Liquidez: Oferta: EQH $1,584.73 (imán inmediato), $1,584.57, $1,589.97. Bear OB $1,477–$1,515 (ya superado). Demanda: Bull FVG $1,555.58–$1,560.77, $1,537.10–$1,553.57, $1,519.29–$1,521.53; LTF $1,552–$1,554; soportes $1,531 / $1,483.
+• 🎯 Plan de Acción: 🟢 Long en retroceso: Zona de Entrada $1,537–$1,553 (Bull FVG 4H) | 🛡️ SL: $1,515 | 🎯 TP: $1,590 / $1,620. 🟡 Sin trade en $1,573: el precio persigue EQH. 🔴 Short táctico solo tras sweep de $1,584.73 con rechazo y CHoCH LTF | 🛡️ SL: $1,605 | 🎯 TP: $1,537. Invalidación alcista: cierre 4H bajo $1,519.
+
+[TICKER: SOL/USDT] | $60.54 | RSI 60.2
+• Estructura (HTF/LTF): 4H en HH+HL (Uptrend), precio $60.54 sobre EMA 21/50 ($59.09 / $58.62) y bajo EMA 200 ($61.75). LTF 1h mixto con CHoCH potencial. Swing high $62.49. Dentro de Bear OB 4H $57.88–$62.49: zona de oferta institucional amplia.
+• Order Flow: Funding +0.0087% (el más alto del trío) | CVD ⚠ divergencia bajista | OI 2,784,477 (-0.63%) | L/S 79.0%/21.0% (máxima carga long). Lectura: activo más frágil del trío. Posicionamiento extremo + precio dentro de OB bajista + CVD negativo = riesgo asimétrico de flush.
+• 💧 Mapa de Liquidez: Oferta: $60.69, $61.16, $61.58, swing high $62.49, EMA 200 $61.75. Demanda: Bull FVG $59.86–$60.42, $59.37–$59.76, $57.77–$57.88; LTF $59.23–$59.38; soportes $58.89 / $58.58. EQL $54.64 (imán lejano).
+• 🎯 Plan de Acción: 🔴 Short en rechazo: Zona de Entrada $61.16–$62.49 (EMA 200 + Bear OB + sweep de swing high) | 🛡️ SL: $63.00 | 🎯 TP: $59.37 / $57.80. 🟢 Long táctico en $59.23–$59.76 (confluencia FVG 4H + LTF) con CHoCH LTF | 🛡️ SL: $58.40 | 🎯 TP: $61.16. 🟡 Sin trade en $60.54. Invalidación short: cierre 4H sobre $62.60.
+
+────────────────────────────────────────
+📊 3. CROSS-ASSET RADAR
+
+📈 ÍNDICES
+| Activo | Sesgo | Nivel Clave | Lectura |
+| :--- | :---: | :--- | :--- |
+| $SPX | 🟡 | $7,427 | $7,378 bajo resistencia, EMAs 7,250/7,363 como piso; estructura mixta. Ruptura de $7,427 abre $7,652. |
+| $NDX | 🟢 | $24,881 | $25,029, líder (+1.14%). Soporte en FVG $24,425–$24,882. Resistencia $25,650. |
+| $DJI | 🟡 | $50,602 | $50,106, downtrend (LH+LL) con FVG bajista $49,502–$50,151 encima. Rezagado, sin convicción. |
+
+💻 TOP TECH
+| Activo | Sesgo | Nivel Clave | Lectura |
+| :--- | :---: | :--- | :--- |
+| $AMZN | 🟢 | $266.71 | $273.24, RSI 63, sobre EMAs 21/50. Pullback al FVG $266.71–$269.88 es zona de compra. Resistencia $274. |
+| $NVDA | 🔴 | $146.10 | $140.81 (+4.36%) rebota en downtrend; FVG bajista $132.46–$146.10 actúa como techo. Riesgo titular chips/China. Rebote sin estructura. |
+| $MSFT | 🔴 | $446.13 | $460.21, bajo EMA 50 ($479.98). Sin soporte hasta $446. Short en rebotes a $477.83. |
+
+🥇 COMMODITIES
+| Activo | Sesgo | Nivel Clave | Lectura |
+| :--- | :---: | :--- | :--- |
+| $GOLD | 🔴 | $3,881 | $3,659 (+1.12%), RSI 43.9, bajo EMAs. Rebote correctivo hacia FVG bajista $3,927–$3,990; sin cambio de estructura. |
+| $SILVER | 🔴 | $43.32 | $42.88 (+3.43%) testea FVG bajista $42.72–$43.32. Rechazo ahí = short. Soporte $41.38. |
+| $WTI | 🔴 | $79.62 | $80.64 (-0.80%), downtrend. Pérdida de $79.62 abre $75.57. Resistencia $84.61. |
+
+📦 ETFS
+| Activo | Sesgo | Nivel Clave | Lectura |
+| :--- | :---: | :--- | :--- |
+| $SPY | 🟢 | $730.33 | $734.44, soporte $730.33 (ex-resistencia). Objetivo $738.91, luego $760.56. |
+| $QQQ | 🟢 | $662.17 | $677.26, RSI 55.8. Resistencia $694.36; pullback a $662 es zona de valor. |
+| $USO | 🔴 | $135.42 | $137.47 (-3.59%), pérdida de EMA 21. Ruptura de $135.42 acelera hacia $132.28. |
+
+────────────────────────────────────────
+🎯 4. TOP 3 WATCHLIST INSTITUCIONAL
+| Ticker | Dirección | Setup (SMC/Técnico) | Zona de Entrada | Invalidación (SL) | Objetivo (TP) |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| $BTC | 🟢 | Mitigación Bull FVG 4H + confluencia LTF 1h | $47,282–$47,802 | $46,650 | $49,588 / $51,100 |
+| $SOL | 🔴 | Sweep swing high + Bear OB 4H + EMA 200 | $61.16–$62.49 | $63.00 | $59.37 / $57.80 |
+| $AMZN | 🟢 | Pullback a Bull FVG diario, sobre EMAs | $266.71–$269.88 | $264.50 | $274.00 / $275.34 |
+
+> ⚠️ Radar de Riesgo: Invalidación crítica: cierre diario de $BTC bajo $46,191 rompe la tesis alcista | Posicionamiento: $SOL L/S 79/21 + funding +0.0087% = máximo riesgo de flush; $BTC OI cayendo con precio al alza (rally sin apalancamiento nuevo), CVD bajista en los tres activos | Evento: 24-dic con liquidez reducida, vigilar titular Trump/China chips (impacto $NVDA, $NDX) y wicks erráticos por baja profundidad | Macro: Fear & Greed 13 con precio en máximos locales; si $DXY recupera 106.5, presión sobre metales y cripto.
