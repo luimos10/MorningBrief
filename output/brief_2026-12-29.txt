@@ -1,0 +1,74 @@
+🏛️ INSTITUTIONAL MORNING BRIEF | 29-DIC-2026
+────────────────────────────────────────
+🌐 1. MACRO & SENTIMIENTO (Flash View)
+• ▪️ DXY / VIX: DXY 106.47 (+0.07%), dólar firme: viento en contra para cripto y metales. VIX 15.8: complacencia en renta variable, desacoplada del miedo extremo en cripto. Divergencia a vigilar.
+• ▪️ Sentimiento: Fear & Greed 12 (Extreme Fear). Capitulación de sentimiento con L/S aún sesgado long (74-81%): el posicionamiento no refleja el miedo. Combustible para flush.
+• ▪️ Catalizadores Hoy: Futuros a la baja tras ataque de EE.UU. a Cuba (riesgo geopolítico, $WTI al alza en titulares). Proveedores de OpenAI ($CRWV, $NBIS, $ORCL) con caídas premarket por supuesto incumplimiento de objetivo interno Q4: presión sobre el complejo IA/Nasdaq. Sin datos macro tier-1 en el input.
+
+────────────────────────────────────────
+⚡ 2. ARQUITECTURA CRYPTO & FLUJO (SMC)
+
+> SEGUIMIENTO BRIEF 28-DIC:
+> ▪️ $BTC ($48,850 → $48,165): el rango de compresión $48,688–$50,419 se resolvió a la baja. Swing low $48,688 perdido, estructura 4H pasó de mixta a LH + LL. Sesgo bajista de ayer VALIDADO. El Bear FVG $48,859–$49,029 actuó como oferta.
+> ▪️ $ETH ($1,547 → $1,545): sin avance, precio plano sobre las EMAs apiladas. Estructura ahora LH + LL. Pila de Bear FVG/OB intacta como techo. Sigue vigente, sin activación.
+> ▪️ $SOL ($59.25 → $59.45): rango intacto. Funding giró de negativo (-0.0020%) a +0.0100%: los shorts fueron expulsados y los longs vuelven a pagar. Setup sin resolver.
+> ▪️ Posicionamiento: OI cayendo en los tres (cierre de posiciones) con L/S aún extremo long en $SOL (81.3%). Riesgo de flush intacto.
+
+[TICKER: BTC/USDT] | $48,165 | RSI 44.1
+• Estructura (HTF/LTF): 4H LH + LL (Bearish), precio bajo EMA 21/50/200 ($48,772 / $48,313 / $50,114). Sweep sell-side en EQH $48,756 ya ejecutado. LTF 1h mixto/transicional con CHoCH potencial: sin confirmación alcista. RSI 44.1.
+• Order Flow: Funding +0.0013% (longs pagan) | CVD bajista alineado con precio | OI 34,494 (+0.32%) | L/S 74.6/25.4: longs atrapados bajo la estructura.
+• 💧 Mapa de Liquidez: Oferta: Bear FVG 4H $48,450–$48,473, Bear FVG $49,442–$49,836, resistencias $49,588 / $49,734, EMA 200 $50,114, swing high $50,419. LTF Bear FVG $48,457–$48,634 y $48,862–$48,910. Demanda: swing low $47,676, EQL $47,460 (imán), soportes $46,132 / $44,468. Sin Bull FVG vigente.
+• 🎯 Plan de Acción: 🔴 Short en retest de Bear FVG LTF $48,457–$48,634 (extensión a $48,862–$48,910) | 🛡️ SL: $49,000 | 🎯 TP1: $47,676 | 🎯 TP2: $47,460 (barrido EQL). Sin sesgo long mientras no haya BOS sobre $49,588.
+
+[TICKER: ETH/USDT] | $1,545 | RSI 45.4
+• Estructura (HTF/LTF): 4H LH + LL (Bearish), precio en EMA 200 ($1,545) y bajo EMA 21/50 ($1,562 / $1,549). Sweep sell-side en EQH $1,584.73 ejecutado. LTF 1h mixto con CHoCH potencial. RSI 45.4, sesgo neutro por compresión sobre la EMA 200.
+• Order Flow: Funding +0.0006% (longs pagan) | CVD bajista alineado | OI 695,073 (-0.50%) | L/S 76.2/23.8: el más sesgado long del trío en términos de riesgo de squeeze.
+• 💧 Mapa de Liquidez: Oferta: Bear FVG 4H $1,552.94–$1,554.13, LTF Bear FVG $1,554–$1,557 y $1,566–$1,570, resistencias $1,584.57–$1,587.85. Demanda: $1,531 / $1,526 / swing low $1,521.8. Sin Bull FVG/OB: la demanda no tiene respaldo estructural.
+• 🎯 Plan de Acción: 🔴 Short en retest de $1,552.94–$1,557 | 🛡️ SL: $1,572 | 🎯 TP1: $1,531 | 🎯 TP2: $1,521.8. Nota: una pérdida de $1,521.8 abre aire hacia la zona de $1,483 (soporte del brief previo).
+
+[TICKER: SOL/USDT] | $59.45 | RSI 47.2
+• Estructura (HTF/LTF): 4H mixta/transicional, compresión. Precio $59.45 bajo EMA 200 ($61.56), entre EMA 21 ($59.77) y soporte $59.41. LTF 1h mixto, CHoCH potencial. RSI 47.2.
+• Order Flow: Funding +0.0100% (el más caro del trío) | CVD bajista alineado | OI 2,826,525 (-0.35%) | L/S 81.3/18.7: extremo long, el más vulnerable a un flush.
+• 💧 Mapa de Liquidez: Oferta: Bear FVG $60.12–$60.51, Bear OB $60.75–$61.87, resistencia $59.89. Demanda: Bull FVG $59.29–$59.62 (activo, donde cotiza), soportes $58.89 / $58.05, swing low $58.05. EQL $54.64 como objetivo de flush extremo.
+• 🎯 Plan de Acción: 🟡 Wait. Dentro del Bull FVG sin confirmación. 🔴 Short si cierre 1h bajo $59.29 (pérdida del FVG): Entrada $59.20 | 🛡️ SL: $60.20 | 🎯 TP: $58.05, extensión a $54.64. Long solo con reclamo de $60.51 (Bear FVG) y CHoCH LTF.
+
+────────────────────────────────────────
+📊 3. CROSS-ASSET RADAR
+
+📈 ÍNDICES
+| Activo | Sesgo | Nivel Clave | Lectura |
+| :--- | :---: | :--- | :--- |
+| $SPX | 🟢 | $7,427 | Resistencia inmediata a $7,419. FVG demanda $7,322–$7,394. Futuros débiles por Cuba: pullback al FVG sería compra. |
+| $NDX | 🟢 | $24,794 | FVG $24,794–$25,109 en juego. Sensible al golpe sobre proveedores de OpenAI. |
+| $DJI | 🟡 | $50,597 | Estructura LH + LL, bajo EMA 50. Sin ventaja direccional. |
+
+💻 TOP TECH
+| Activo | Sesgo | Nivel Clave | Lectura |
+| :--- | :---: | :--- | :--- |
+| $AMZN | 🟢 | $275.34 | Único con RSI 63.5 y EMAs alcistas. Tests de resistencia única; FVG demanda $266.71–$269.88. |
+| $NVDA | 🟡 | $145.93 | LH + LL bajo EMA 200 ($160.30). Riesgo por noticia OpenAI/IA: no perseguir. |
+| $GOOGL | 🟡 | $276.86 | Mayor caída del grupo (-0.94%), LH + LL. Soporte $276.86 en vigilancia. |
+
+🥇 COMMODITIES
+| Activo | Sesgo | Nivel Clave | Lectura |
+| :--- | :---: | :--- | :--- |
+| $GOLD | 🔴 | $3,581.6 | LH + LL, RSI 40.5. Bajo ambas EMAs; DXY firme. Pérdida de $3,581 apunta a $3,425. |
+| $SILVER | 🔴 | $43.32 | Rebote +2.47% hacia FVG bajista $42.72–$43.32: zona de oferta, no de compra. |
+| $WTI | 🔴 | $79.62 | Estructura bajista, pero titular de Cuba da soporte táctico. Vigilar $79.07. |
+
+📦 ETFS
+| Activo | Sesgo | Nivel Clave | Lectura |
+| :--- | :---: | :--- | :--- |
+| $SPY | 🟢 | $738.91 | Resistencia en el precio. FVG demanda $729.06–$736.27. |
+| $QQQ | 🟢 | $670.27 | FVG demanda $670.27–$678.54, precio en el borde superior. |
+| $GLD | 🔴 | $332.97 | -1.03%, rechazo en FVG bajista $332.97–$335.23. |
+
+────────────────────────────────────────
+🎯 4. TOP 3 WATCHLIST INSTITUCIONAL
+| Ticker | Dirección | Setup (SMC/Técnico) | Zona de Entrada | Invalidación (SL) | Objetivo (TP) |
+| :--- | :---: | :--- | :--- | :--- | :--- |
+| $BTC | 🔴 | Retest Bear FVG LTF 1h tras LL en 4H, CVD alineado | $48,457–$48,634 | $49,000 | $47,676 / $47,460 |
+| $ETH | 🔴 | Rechazo Bear FVG 4H, sin demanda estructural | $1,553–$1,557 | $1,572 | $1,531 / $1,521.8 |
+| $SPX | 🟢 | Mitigación FVG alcista 1D tras apertura débil | $7,322–$7,350 | $7,280 | $7,427 / $7,652 |
+
+> ⚠️ Radar de Riesgo: Invalidación crítica: cierre 4H de $BTC sobre $49,588 (rompe tesis bajista y fuerza cobertura de shorts) | Posicionamiento: L/S 74-81% long en el trío con OI contrayéndose y funding positivo: la cascada de liquidaciones long es el riesgo dominante, especialmente en $SOL (funding +0.0100%) | Evento: ataque de EE.UU. a Cuba, extensión geopolítica con riesgo de gap en futuros; sin confirmación de escalada | Volatilidad: Extreme Fear (12) vs VIX 15.8 es divergencia: si renta variable corrige, el contagio a cripto llegaría con liquidez fina de fin de año.
